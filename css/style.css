@@ -1,0 +1,188 @@
+/* Basic reset */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #eef2f6;
+  color: #1f2933;
+  line-height: 1.5;
+}
+
+/* Header and footer */
+.site-header {
+  background-color: #1f4e79;
+  color: #ffffff;
+  text-align: center;
+  padding: 28px 16px;
+}
+
+.site-footer {
+  text-align: center;
+  padding: 20px 16px;
+  color: #52606d;
+}
+
+/* Page layout */
+.container {
+  max-width: 960px;
+  margin: 24px auto 0;
+  padding: 0 16px;
+}
+
+.card {
+  background-color: #ffffff;
+  border: 1px solid #d3dce6;
+  border-radius: 8px;
+  padding: 20px;
+  margin-bottom: 24px;
+}
+
+.card h2 {
+  font-size: 20px;
+  margin-bottom: 14px;
+}
+
+/* Form */
+.task-form {
+  display: flex;
+  gap: 14px;
+  align-items: flex-end;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.field-title {
+  flex: 1;
+}
+
+.field label {
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.field input,
+.field select {
+  height: 42px;
+  padding: 0 10px;
+  font-size: 16px;
+  font-family: inherit;
+  border: 1px solid #9aa5b1;
+  border-radius: 6px;
+  background-color: #ffffff;
+}
+
+/* Buttons */
+.btn {
+  padding: 8px 14px;
+  font-size: 14px;
+  font-family: inherit;
+  border: 1px solid transparent;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.btn-add {
+  height: 42px;
+  background-color: #1f4e79;
+  color: #ffffff;
+  font-weight: bold;
+}
+
+.btn-add:hover {
+  background-color: #163a5a;
+}
+
+.filters {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.btn-filter {
+  background-color: #ffffff;
+  border-color: #9aa5b1;
+}
+
+.btn-filter.active {
+  background-color: #1f4e79;
+  border-color: #1f4e79;
+  color: #ffffff;
+}
+
+.btn-edit {
+  background-color: #e4ebf2;
+  color: #1f2933;
+}
+
+.btn-delete {
+  background-color: #ffffff;
+  border-color: #b42318;
+  color: #b42318;
+}
+
+/* Task list */
+.task-list {
+  list-style: none;
+}
+
+.task {
+  display: grid;
+  grid-template-columns: 24px 1fr 84px 110px auto;
+  gap: 12px;
+  align-items: center;
+  padding: 12px 0;
+  border-top: 1px solid #d3dce6;
+}
+
+.task input[type="checkbox"] {
+  width: 18px;
+  height: 18px;
+}
+
+.task time {
+  font-size: 14px;
+  color: #52606d;
+}
+
+.actions {
+  display: flex;
+  gap: 8px;
+}
+
+/* Priority labels: a different color for each level */
+.priority {
+  text-align: center;
+  font-size: 13px;
+  font-weight: bold;
+  padding: 3px 10px;
+  border-radius: 12px;
+}
+
+.priority.low {
+  background-color: #d5f0dc;
+  color: #14532d;
+}
+
+.priority.medium {
+  background-color: #ffe9b0;
+  color: #6b4200;
+}
+
+.priority.high {
+  background-color: #fbd5d5;
+  color: #8a1212;
+}
+
+/* Completed tasks */
+.task.completed .task-title {
+  text-decoration: line-through;
+  color: #616e7c;
+}
