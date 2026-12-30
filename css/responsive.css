@@ -1,0 +1,56 @@
+/* Tablet: title takes the full row, other fields share the next row */
+@media (max-width: 768px) {
+  .task-form {
+    flex-wrap: wrap;
+  }
+
+  .field {
+    flex: 1;
+  }
+
+  .field-title {
+    flex: 1 1 100%;
+  }
+
+  .task {
+    grid-template-columns: 24px 1fr 84px 100px;
+  }
+
+  .actions {
+    grid-column: 2 / -1;
+  }
+}
+
+/* Mobile: form fields are stacked vertically */
+@media (max-width: 480px) {
+  .task-form {
+    flex-direction: column;
+    flex-wrap: nowrap;
+    align-items: stretch;
+  }
+
+  .field,
+  .field-title {
+    flex: none;
+  }
+
+  .filters .btn {
+    flex: 1;
+  }
+
+  .task {
+    grid-template-columns: 24px 84px 1fr;
+  }
+
+  .task-title {
+    grid-column: 2 / -1;
+  }
+
+  .priority {
+    grid-column: 2;
+  }
+
+  .actions .btn {
+    flex: 1;
+  }
+}
