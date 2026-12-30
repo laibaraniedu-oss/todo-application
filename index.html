@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Daily Tasks</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <h1>My Daily Tasks</h1>
+    <p>Plan your day and keep track of your work.</p>
+  </header>
+
+  <main class="container">
+
+    <!-- Form to add a new task -->
+    <section class="card">
+      <h2>Add a New Task</h2>
+      <form class="task-form">
+        <div class="field field-title">
+          <label for="task-title">Task title</label>
+          <input type="text" id="task-title" name="title" placeholder="e.g. Finish assignment">
+        </div>
+
+        <div class="field">
+          <label for="due-date">Due date</label>
+          <input type="date" id="due-date" name="dueDate">
+        </div>
+
+        <div class="field">
+          <label for="priority">Priority</label>
+          <select id="priority" name="priority">
+            <option value="low">Low</option>
+            <option value="medium">Medium</option>
+            <option value="high">High</option>
+          </select>
+        </div>
+
+        <!-- type="button" because the page is static for now -->
+        <button type="button" class="btn btn-add">Add Task</button>
+      </form>
+    </section>
+
+    <!-- Filter buttons and task list -->
+    <section class="card">
+      <h2>Task List</h2>
+
+      <div class="filters">
+        <button type="button" class="btn btn-filter active">All</button>
+        <button type="button" class="btn btn-filter">Active</button>
+        <button type="button" class="btn btn-filter">Completed</button>
+      </div>
+
+      <ul class="task-list">
+        <li class="task">
+          <input type="checkbox" id="task1">
+          <label for="task1" class="task-title">Complete the MERN exercise</label>
+          <span class="priority high">High</span>
+          <time datetime="2027-01-02">2 Jan 2027</time>
+          <div class="actions">
+            <button type="button" class="btn btn-edit">Edit</button>
+            <button type="button" class="btn btn-delete">Delete</button>
+          </div>
+        </li>
+
+        <li class="task completed">
+          <input type="checkbox" id="task2" checked>
+          <label for="task2" class="task-title">Buy groceries</label>
+          <span class="priority low">Low</span>
+          <time datetime="2026-12-30">30 Dec 2026</time>
+          <div class="actions">
+            <button type="button" class="btn btn-edit">Edit</button>
+            <button type="button" class="btn btn-delete">Delete</button>
+          </div>
+        </li>
+
+        <li class="task">
+          <input type="checkbox" id="task3">
+          <label for="task3" class="task-title">Revise CSS Flexbox and Grid</label>
+          <span class="priority medium">Medium</span>
+          <time datetime="2027-01-04">4 Jan 2027</time>
+          <div class="actions">
+            <button type="button" class="btn btn-edit">Edit</button>
+            <button type="button" class="btn btn-delete">Delete</button>
+          </div>
+        </li>
+
+        <li class="task completed">
+          <input type="checkbox" id="task4" checked>
+          <label for="task4" class="task-title">Pay the electricity bill</label>
+          <span class="priority high">High</span>
+          <time datetime="2026-12-29">29 Dec 2026</time>
+          <div class="actions">
+            <button type="button" class="btn btn-edit">Edit</button>
+            <button type="button" class="btn btn-delete">Delete</button>
+          </div>
+        </li>
+
+        <li class="task">
+          <input type="checkbox" id="task5">
+          <label for="task5" class="task-title">Go for a 30 minute walk</label>
+          <span class="priority low">Low</span>
+          <time datetime="2027-01-05">5 Jan 2027</time>
+          <div class="actions">
+            <button type="button" class="btn btn-edit">Edit</button>
+            <button type="button" class="btn btn-delete">Delete</button>
+          </div>
+        </li>
+      </ul>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2027 My Daily Tasks</p>
+  </footer>
+
+</body>
+</html>
